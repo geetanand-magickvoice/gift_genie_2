@@ -1,0 +1,20 @@
+{
+  "name": "gift-genie",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gift Genie: gift storefront + CRM with AI gift-suggestion calls (MagickVoice) and WhatsApp follow-up",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "test": "node scripts/test-core.mjs",
+    "simulate:call": "node scripts/simulate-call.mjs"
+  },
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": {
+    "next": "^15.5.7",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  }
+}
